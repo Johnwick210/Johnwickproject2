@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinPay - Modern Financial Solutions</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="bi bi-wallet2 text-primary"></i> FinPay
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#features">Features</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#pricing">Pricing</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                    <li class="nav-item ms-lg-3">
+                        <a class="btn btn-outline-primary btn-sm me-2" href="login.html">Login</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-primary btn-sm" href="signup.html">Sign Up</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 fade-in-hero">
+                    <h1 class="display-3 fw-bold mb-4">Smart Financial Solutions for Modern Life</h1>
+                    <p class="lead mb-4 text-muted">Manage your finances effortlessly with our cutting-edge platform.
+                        Track expenses, send money, and achieve your financial goals.</p>
+                    <div class="hero-buttons">
+                        <a href="signup.html" class="btn btn-primary btn-lg me-3 hover-lift">Get Started</a>
+                        <a href="#features" class="btn btn-outline-primary btn-lg hover-lift">Learn More</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center fade-in-hero-delayed">
+                    <div class="hero-image-placeholder">
+                        <picture>
+                            <source
+                                srcset="https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=1200&q=80"
+                                media="(min-width: 576px)">
+                            <source srcset="images/hero-photo.jpg" media="(min-width: 576px)">
+                            <img src="images/hero.svg" alt="Hero" class="img-fluid rounded-3 shadow-lg hero-photo">
+                        </picture>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section py-5">
+        <div class="container">
+            <div class="text-center mb-5 scroll-reveal">
+                <h2 class="display-5 fw-bold mb-3">Why Choose FinPay?</h2>
+                <p class="lead text-muted">Powerful features designed for your financial success</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-4 scroll-reveal">
+                    <div class="feature-card text-center p-4 h-100">
+                        <div class="feature-icon mb-3">
+                            <i class="bi bi-shield-check display-4 text-primary"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">Secure & Safe</h4>
+                        <p class="text-muted">Bank-level encryption protects your data and transactions 24/7 with
+                            advanced security protocols.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4 scroll-reveal">
+                    <div class="feature-card text-center p-4 h-100">
+                        <div class="feature-icon mb-3">
+                            <i class="bi bi-lightning-charge display-4 text-primary"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">Instant Transfers</h4>
+                        <p class="text-muted">Send and receive money instantly with zero delays. Real-time notifications
+                            keep you updated.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4 scroll-reveal">
+                    <div class="feature-card text-center p-4 h-100">
+                        <div class="feature-icon mb-3">
+                            <i class="bi bi-graph-up-arrow display-4 text-primary"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">Smart Analytics</h4>
+                        <p class="text-muted">Track your spending patterns and get insights to make better financial
+                            decisions effortlessly.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing-section py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5 scroll-reveal">
+                <h2 class="display-5 fw-bold mb-3">Simple, Transparent Pricing</h2>
+                <p class="lead text-muted">Choose the plan that works best for you</p>
+            </div>
+
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-4 scroll-reveal">
+                    <div class="pricing-card p-4 text-center h-100">
+                        <h5 class="text-uppercase text-muted mb-3">Free</h5>
+                        <div class="display-4 fw-bold mb-3">$0<span class="fs-6 text-muted">/mo</span></div>
+                        <ul class="list-unstyled mb-4">
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Basic Dashboard
+                            </li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Up to 10
+                                Transactions</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Email Support</li>
+                        </ul>
+                        <a href="signup.html" class="btn btn-outline-primary w-100">Get Started</a>
+                    </div>
+                </div>
+
+                <div class="col-md-4 scroll-reveal">
+                    <div class="pricing-card featured p-4 text-center h-100">
+                        <span class="badge bg-primary mb-3">Most Popular</span>
+                        <h5 class="text-uppercase text-muted mb-3">Pro</h5>
+                        <div class="display-4 fw-bold mb-3">$9<span class="fs-6 text-muted">/mo</span></div>
+                        <ul class="list-unstyled mb-4">
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Advanced Analytics
+                            </li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Unlimited
+                                Transactions</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Priority Support
+                            </li>
+                        </ul>
+                        <a href="signup.html" class="btn btn-primary w-100">Get Started</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 scroll-reveal">
+                    <picture>
+                        <source
+                            srcset="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=80"
+                            media="(min-width: 576px)">
+                        <source srcset="images/hero-photo.jpg" media="(min-width: 576px)">
+                        <img src="images/about.svg" alt="About FinPay" class="img-fluid rounded-3 shadow hero-photo">
+                    </picture>
+                </div>
+                <div class="col-lg-6 scroll-reveal">
+                    <h2 class="display-5 fw-bold mb-4">Built for the Future of Finance</h2>
+                    <p class="lead text-muted mb-4">FinPay combines cutting-edge technology with user-friendly design to
+                        deliver a seamless financial experience. Our mission is to empower individuals and businesses to
+                        take control of their financial future.</p>
+                    <p class="lead text-muted">Have questions? We'd love to hear from you</p>
+                </div>
+
+                <div class="row justify-content-center">
+                    <div class="col-lg-6 scroll-reveal">
+                        <form class="contact-form">
+                            <div class="mb-3">
+                                <input type="text" class="form-control" placeholder="Your Name" required>
+                            </div>
+                            <div class="mb-3">
+                                <input type="email" class="form-control" placeholder="Your Email" required>
+                            </div>
+                            <div class="mb-3">
+                                <textarea class="form-control" rows="5" placeholder="Your Message" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100 hover-lift">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-5 bg-dark text-white">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5 class="fw-bold mb-3"><i class="bi bi-wallet2"></i> FinPay</h5>
+                    <p class="text-muted">Your trusted partner for modern financial solutions.</p>
+                    <div class="social-icons">
+                        <a href="#" class="text-white me-3"><i class="bi bi-facebook fs-5"></i></a>
+                        <a href="#" class="text-white me-3"><i class="bi bi-twitter fs-5"></i></a>
+                        <a href="#" class="text-white me-3"><i class="bi bi-instagram fs-5"></i></a>
+                        <a href="#" class="text-white"><i class="bi bi-linkedin fs-5"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <h6 class="fw-bold mb-3">Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#features" class="text-muted text-decoration-none">Features</a></li>
+                        <li class="mb-2"><a href="#pricing" class="text-muted text-decoration-none">Pricing</a></li>
+                        <li class="mb-2"><a href="#about" class="text-muted text-decoration-none">About Us</a></li>
+                        <li class="mb-2"><a href="#contact" class="text-muted text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <h6 class="fw-bold mb-3">Legal</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Privacy Policy</a></li>
+                        <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Terms of Service</a></li>
+                        <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Security</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr class="border-secondary my-4">
+
+            <div class="text-center text-muted">
+                <p class="mb-0">&copy; 2025 FinPay. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>
